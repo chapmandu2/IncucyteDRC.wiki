@@ -1,6 +1,8 @@
 The IncucyteDRC package provides functionality for the analysis of data from live cell imaging cell proliferation experiments carried out on the Essen Biosciences IncuCyte ZOOM instrument
 
-It is described in a paper by [Chapman et al 2016 on F1000Research](http://f1000research.com/articles/5-962/).
+It is described in a paper by [Chapman et al 2016](http://f1000research.com/articles/5-962/) in F1000Research.  There are two vignettes describing the package that can be viewed by typing `browseVignettes('IncucyteDRC')` once the package is installed and loaded or by clicking on the links below:
+[Overview of IncucyteDRC](https://cran.r-project.org/web/packages/IncucyteDRC/vignettes/Overview.html)
+[Exporting from IncucyteDRC](https://cran.r-project.org/web/packages/IncucyteDRC/vignettes/IncucyteZoomExport.html)
 
 The production version can be found on CRAN:
 https://cran.r-project.org/web/packages/IncucyteDRC/
