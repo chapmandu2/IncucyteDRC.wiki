@@ -9,13 +9,13 @@ Whereas the development version is on GitHub:
 https://github.com/chapmandu2/IncucyteDRC
 
 Further information on installation and common issues can be found on the git repo wiki:
+https://github.com/chapmandu2/IncucyteDRC/wiki/Installation-Issues
 
-
-There is a hosted version of the shiny app to try out the package without installing it at the link below:
+There is a hosted version of the shiny app to try out the package without installing it:
 https://cruk-mi-ddu.shinyapps.io/IncucyteDRC_app2/
 
 Example data can be found in the git repo at:
 https://github.com/chapmandu2/IncucyteDRC/tree/master/inst/extdata
 
-Help with common installation issues is provided in on the GitHub wiki page:
-
+If you find any bugs or have any feature suggestions please submit an issue on GitHub:
+https://github.com/chapmandu2/IncucyteDRC/issues
