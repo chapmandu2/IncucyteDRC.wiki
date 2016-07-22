@@ -4,4 +4,8 @@ There is a hosted version of the shiny app to try out the package at the link be
 
 https://cruk-mi-ddu.shinyapps.io/IncucyteDRC_app2/
 
+Example data can be found in the git repo at:
+
+https://github.com/chapmandu2/IncucyteDRC/tree/master/inst/extdata
+
 Help with common installation issues is provided in this wiki on the Installation Issues page
