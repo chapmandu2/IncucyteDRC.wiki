@@ -1,4 +1,4 @@
-The IncucyteDRC package is described in a paper by Chapman et al 2016 on F1000Research.
+The IncucyteDRC package is described in a paper by [Chapman et al 2016 on F1000Research](http://f1000research.com/articles/5-962/).
 
 There is a hosted version of the shiny app to try out the package at the link below:
 
