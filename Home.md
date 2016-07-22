@@ -1,3 +1,7 @@
-Welcome to the IncucyteDRC wiki!
+The IncucyteDRC package is described in a paper by Chapman et al 2016 on F1000Research.
 
-Installation Issues
+There is a hosted version of the shiny app to try out the package at the link below:
+
+https://cruk-mi-ddu.shinyapps.io/IncucyteDRC_app2/
+
+Help with common installation issues is provided in this wiki on the Installation Issues page
