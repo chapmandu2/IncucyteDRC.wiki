@@ -1,11 +1,21 @@
-The IncucyteDRC package is described in a paper by [Chapman et al 2016 on F1000Research](http://f1000research.com/articles/5-962/).
+The IncucyteDRC package provides functionality for the analysis of data from live cell imaging cell proliferation experiments carried out on the Essen Biosciences IncuCyte ZOOM instrument
 
-There is a hosted version of the shiny app to try out the package at the link below:
+It is described in a paper by [Chapman et al 2016 on F1000Research](http://f1000research.com/articles/5-962/).
 
+The production version can be found on CRAN:
+https://cran.r-project.org/web/packages/IncucyteDRC/
+
+Whereas the development version is on GitHub:
+https://github.com/chapmandu2/IncucyteDRC
+
+Further information on installation and common issues can be found on the git repo wiki:
+
+
+There is a hosted version of the shiny app to try out the package without installing it at the link below:
 https://cruk-mi-ddu.shinyapps.io/IncucyteDRC_app2/
 
 Example data can be found in the git repo at:
-
 https://github.com/chapmandu2/IncucyteDRC/tree/master/inst/extdata
 
-Help with common installation issues is provided in this wiki on the Installation Issues page
+Help with common installation issues is provided in on the GitHub wiki page:
+
